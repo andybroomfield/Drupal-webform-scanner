@@ -1,0 +1,8 @@
+{
+  "name": "Form to Drupal YAML",
+  "description": "Scan paper forms or upload PDFs and convert them directly to Drupal Webform YAML configuration using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
